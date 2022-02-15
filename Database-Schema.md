@@ -11,7 +11,8 @@
 | username        | string   | not null, unique          |
 | email           | string   | not null, unique          |
 | hashedPassword  | string   | not null                  |
-| balance         | decimal  | not null                  |
+| init_balance    | decimal  | not null                  |
+| curr_balance    | decimal  | not null                  |
 
 ### `stocks`
 
