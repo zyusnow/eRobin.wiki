@@ -44,6 +44,7 @@
 | ---             | ---       | ---                       |
 | id              | int       | not null, pk              |
 | total_shares    | int       | not null                  |
+| avg_price       | float     | not null                  |
 | ticker          | int       | not null                  |
 | user_id         | int       | not null, foreign_key     |
 
