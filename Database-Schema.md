@@ -1,3 +1,6 @@
+![Database Schema Visual](https://res.cloudinary.com/dprnsux1z/image/upload/v1644908452/WX20220214-230029_ciue6y.png)
+
+
 ### `users`
 
 | column name     | data type | details                  |
