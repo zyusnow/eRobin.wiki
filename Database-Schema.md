@@ -20,7 +20,7 @@
 | ---             | ---       | ---                       |
 | id              | int       | not null, pk              |
 | ticker          | string    | not null, unique          |
-
+| company_name    | string    | not null          |
 
 ### `watchlists`
 
