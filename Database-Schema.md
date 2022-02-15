@@ -1,4 +1,4 @@
-![Database Schema Visual](https://res.cloudinary.com/dprnsux1z/image/upload/v1644943515/WX20220215-084507_jjrlvq.png)
+![Database Schema Visual](https://res.cloudinary.com/dprnsux1z/image/upload/v1644966905/WX20220215-151431_qgk2is.png)
 
 
 ### `users`
