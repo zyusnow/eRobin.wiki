@@ -51,7 +51,6 @@
 | column name     | data type | details                   |
 | ---             | ---       | ---                       |
 | id              | int       | not null, pk              |
-| purchased_price | decimal   | not null                  |
 | total_shares    | int       | not null                  |
 | stock_id        | int       | not null, foreign_key     |
 | user_id         | int       | not null, foreign_key     |
