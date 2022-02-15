@@ -1,4 +1,4 @@
-![Database Schema Visual](https://res.cloudinary.com/dprnsux1z/image/upload/v1644967940/erobin_kgkprs.png)
+![Database Schema Visual](https://res.cloudinary.com/dprnsux1z/image/upload/v1644968133/schema_eip1jr.png)
 
 
 ### `users`
