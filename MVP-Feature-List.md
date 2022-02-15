@@ -5,7 +5,7 @@
 - A demo user can try out the site without an account
 
 ## 2. Watchlists(CRUD)
-- Users can create, view, update, and delete a watchlist
+- Users can view, update, and delete a watchlist
 - In each watchlist, users can add/remove stocks to the watchlist
 
 ## 3. Stock Search
