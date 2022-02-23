@@ -26,6 +26,16 @@
 
 * `user_id` references `users` table
 
+### `watchlist_tickers`
+
+| column name     | data type | details                   |
+| ---             | ---       | ---                       |
+| id              | int       | not null, pk              |
+| ticker          | string    | not null                  |
+| watchlist_id    | int       | not null, foreign_key     |
+
+* `watchlist_id` references `watchlists` table
+
 ### `transactions`
 
 | column name       | data type | details                   |
